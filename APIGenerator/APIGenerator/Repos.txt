@@ -25,7 +25,6 @@ https://github.com/BHoM/LadybugTools_Toolkit
 https://github.com/BHoM/Lusas_Toolkit
 https://github.com/BHoM/MidasCivil_Toolkit
 https://github.com/BHoM/Mongo_Toolkit
-https://github.com/BHoM/OpenStreetMap_Toolkit
 https://github.com/BHoM/PowerPoint_Toolkit
 https://github.com/BHoM/RAM_Toolkit
 https://github.com/BHoM/Revit_Toolkit
