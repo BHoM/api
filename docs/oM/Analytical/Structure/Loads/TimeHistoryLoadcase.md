@@ -53,7 +53,7 @@ The following properties are defined as extension methods in one of the BHoM_Eng
 | Name             | Type             | Description      | Quantity         | Engine           |
 |------------------|------------------|------------------|------------------|------------------|
 | IsNull | [bool](https://learn.microsoft.com/en-us/dotnet/api/System.Boolean?view=netstandard-2.0) | Checks if a Case is null and outputs relevant error message. | - | Structure_Engine |
-| IsValid | [bool](https://learn.microsoft.com/en-us/dotnet/api/System.Boolean?view=netstandard-2.0) | Checks if a case, a Loadcase or a LoadCombination, is valid by performing null checks and basic checks on its properties. | - | Structure_Engine |
+| IsValid | [bool](https://learn.microsoft.com/en-us/dotnet/api/System.Boolean?view=netstandard-2.0) | Checks if a case, a Loadcase or a LoadCombination, is valid by performing null checks and basic checks on its properties. <br>For a LoadCombination, also checks the cases and factors it holds, validating each nested case, and that it does not contain itself. | - | Structure_Engine |
 
 
 ## Code and Schema
