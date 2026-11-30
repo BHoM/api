@@ -29,7 +29,6 @@ https://github.com/BHoM/PowerPoint_Toolkit
 https://github.com/BHoM/RAM_Toolkit
 https://github.com/BHoM/Revit_Toolkit
 https://github.com/BHoM/RFEM5_Toolkit
-https://github.com/BHoM/RFEM6_Toolkit
 https://github.com/BHoM/Robot_Toolkit
 https://github.com/BHoM/SAP_Toolkit
 https://github.com/BHoM/SAP2000_Toolkit
