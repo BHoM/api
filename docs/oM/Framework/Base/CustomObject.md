@@ -39,7 +39,7 @@ The following properties are defined as extension methods in one of the BHoM_Eng
 
 | Name             | Type             | Description      | Quantity         | Engine           |
 |------------------|------------------|------------------|------------------|------------------|
-| Geometry | [IGeometry](/api/oM/Dimensional/Geometry/Interface/IGeometry) | - | - | BHoM_Engine |
+| Geometry | [IGeometry](/api/oM/Dimensional/Geometry/Interface/IGeometry) | Gets the geometry held in the CustomData of a CustomObject: any value that is a geometry, a BHoMObject with geometry, or a collection of those.<br>Returns that geometry if exactly one is found, otherwise a CompositeGeometry of all of them (empty if none are found). | - | BHoM_Engine |
 | Geometry3D | [IGeometry](/api/oM/Dimensional/Geometry/Interface/IGeometry) | Queries a three-dimensional geometry out of each value stored in a CustomObject's CustomData dictionary.If multiple geometries are obtained, they are combined into a single CompositeGeometry. | - | BHoM_Engine |
 | GetProperties | [List](https://learn.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1?view=netstandard-2.0)&lt;[Property](/api/oM/Framework/Base/Reflection/Property)&gt; | Extract the list of properties found in a custom object. | - | BHoM_Engine |
 | PropertyDictionary | [Dictionary](https://learn.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2?view=netstandard-2.0)&lt;[string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0), [object](https://learn.microsoft.com/en-us/dotnet/api/System.Object?view=netstandard-2.0)&gt; | - | - | Reflection_Engine |
