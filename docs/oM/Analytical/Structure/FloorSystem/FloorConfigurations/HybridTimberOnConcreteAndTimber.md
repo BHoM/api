@@ -2,7 +2,7 @@
 title: HybridTimberOnConcreteAndTimber
 ---
 
-# <small>BH.oM.Structure.FloorSystem.FloorConfigurations.</small>**HybridTimberOnConcreteAndTimber**
+# <small>BH.oM.Structure.FloorSystem.</small>**HybridTimberOnConcreteAndTimber**
 
 Hybrid floor configuration of a timber slab supported on timber secondary beams spanning between concrete primary beams.
 
@@ -79,16 +79,3 @@ The C# class definition is available on github:
 - [HybridTimberOnConcreteAndTimber.cs](https://github.com/BHoM/BHoM/blob/develop/Structure_oM/FloorSystem\FloorConfigurations\HybridTimberOnConcreteAndTimber.cs)
 
 All history and changes of the class can be found by inspection the history.
-### JSON Schema implementation
-
-The object is defined as a JSON schema. You can validate a JSON instance against this schema by reference. To do this, use the schema reference below in a validator like [this one](https://www.jsonschemavalidator.net/).
-
-``` json title="JSON Schema"
-{
- "$ref" : "https://raw.githubusercontent.com/BHoM/BHoM_JSONSchema/develop/Structure_oM/FloorSystem/FloorConfigurations/HybridTimberOnConcreteAndTimber.json"
-}
-```
-
-The JSON Schema is available on github here:
-
-- [HybridTimberOnConcreteAndTimber.json](https://github.com/BHoM/BHoM_JSONSchema/blob/develop/Structure_oM/FloorSystem/FloorConfigurations/HybridTimberOnConcreteAndTimber.json)
