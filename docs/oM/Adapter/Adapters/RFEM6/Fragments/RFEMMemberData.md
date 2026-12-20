@@ -28,6 +28,7 @@ The following properties are defined on the class
 |------------------|------------------|------------------|------------------|
 | MemberType | [string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0) | RFEM member type name when it has no BHoM equivalent, for example Rigid. Empty for ordinary beams, trusses and tie members. | - |
 | RotationHelpNode | [Node](/api/oM/Analytical/Structure/Elements/Node) | Node RFEM uses to orient the member when the rotation is defined by a help node rather than an angle. | - |
+| RotationPlane | [MemberRotationPlane](/api/oM/Adapter/Adapters/RFEM6/Fragments/Enums/MemberRotationPlane) | Local plane of the member that contains the rotation help node: XY points the local y-axis at it, XZ the local z-axis. Only used with a help node. | - |
 | NodesOnMember | [List](https://learn.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1?view=netstandard-2.0)&lt;[Node](/api/oM/Analytical/Structure/Elements/Node)&gt; | Nodes RFEM places along the member, between its ends. These are not extra bar ends, and each node keeps its own support. | - |
 
 
