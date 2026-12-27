@@ -51,10 +51,10 @@ The following properties are defined as extension methods in one of the BHoM_Eng
 
 | Name             | Type             | Description      | Quantity         | Engine           |
 |------------------|------------------|------------------|------------------|------------------|
-| Length | [double](https://learn.microsoft.com/en-us/dotnet/api/System.Double?view=netstandard-2.0) | - | - | Acoustic_Engine |
-| Order | [int](https://learn.microsoft.com/en-us/dotnet/api/System.Int32?view=netstandard-2.0) | - | - | Acoustic_Engine |
-| SoundLevel | [SoundLevel](/api/oM/Analytical/Acoustic/Parameters/SoundLevel) | - | - | Acoustic_Engine |
-| TravelTime | [double](https://learn.microsoft.com/en-us/dotnet/api/System.Double?view=netstandard-2.0) | - | - | Acoustic_Engine |
+| Length | [double](https://learn.microsoft.com/en-us/dotnet/api/System.Double?view=netstandard-2.0) | Gets the total length of the path of an acoustic ray. | [Length](/api/oM/Dimensional/Quantities/Attributes/Length) [m] | Acoustic_Engine |
+| Order | [int](https://learn.microsoft.com/en-us/dotnet/api/System.Int32?view=netstandard-2.0) | Gets the order of an acoustic ray, i.e. the number of panels it bounces off between the speaker and the receiver. | - | Acoustic_Engine |
+| SoundLevel | [SoundLevel](/api/oM/Analytical/Acoustic/Parameters/SoundLevel) | Calculates the sound level of an acoustic ray from the lengths of the segments of its path. | - | Acoustic_Engine |
+| TravelTime | [double](https://learn.microsoft.com/en-us/dotnet/api/System.Double?view=netstandard-2.0) | Calculates the time it takes for sound to travel along the full path of an acoustic ray. | [Time](/api/oM/Dimensional/Quantities/Attributes/Time) [s] | Acoustic_Engine |
 
 
 ## Code and Schema

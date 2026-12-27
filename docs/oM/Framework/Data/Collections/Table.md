@@ -48,8 +48,8 @@ The following properties are defined as extension methods in one of the BHoM_Eng
 
 | Name             | Type             | Description      | Quantity         | Engine           |
 |------------------|------------------|------------------|------------------|------------------|
-| Axes | [List](https://learn.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1?view=netstandard-2.0)&lt;[string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0)&gt; | Gets the names of all the axes in the table | - | Data_Engine |
-| Values | [List](https://learn.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1?view=netstandard-2.0)&lt;[CustomObject](/api/oM/Framework/Base/CustomObject)&gt; | Gets all table rows. Values returned as CustomObjects | - | Data_Engine |
+| Axes | [List](https://learn.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1?view=netstandard-2.0)&lt;[string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0)&gt; | Gets the names of all the axes in the table. | - | Data_Engine |
+| Values | [List](https://learn.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1?view=netstandard-2.0)&lt;[CustomObject](/api/oM/Framework/Base/CustomObject)&gt; | Gets all table rows. Values returned as CustomObjects. | - | Data_Engine |
 
 
 ## Code and Schema

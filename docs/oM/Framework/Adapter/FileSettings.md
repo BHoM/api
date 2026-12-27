@@ -4,7 +4,7 @@ title: FileSettings
 
 # <small>BH.oM.Adapter.</small>**FileSettings**
 
-The fileSettings, file name and directory, to use with an adapter for push and pull
+The fileSettings, file name and directory, to use with an adapter for push and pull.
 
 ## Class structure
 
@@ -27,7 +27,7 @@ The following properties are defined on the class
 
 | Name             | Type             | Description      | Quantity         |
 |------------------|------------------|------------------|------------------|
-| FileName | [string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0) | The name of the file, including the file extension | - |
+| FileName | [string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0) | The name of the file, including the file extension. | - |
 | Directory | [string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0) | The folder directory on your computer where the file is to be located. Directory should not include the name of the file. | - |
 
 
@@ -49,7 +49,7 @@ The following properties are defined as extension methods in one of the BHoM_Eng
 
 | Name             | Type             | Description      | Quantity         | Engine           |
 |------------------|------------------|------------------|------------------|------------------|
-| GetFullFileName | [string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0) | Queries the full file path to where the file is located on your computer, for use with the file settings | - | Adapter_Engine |
+| GetFullFileName | [string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0) | Queries the full file path to where the file is located on your computer, for use with the file settings. | - | Adapter_Engine |
 
 
 ## Code and Schema

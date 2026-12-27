@@ -274,7 +274,7 @@ title: IObject
     - BH.oM.Adapter.Commands.[Close](/api/oM/Framework/Adapter/ExecuteCommands/Close)
     - BH.oM.Adapter.Commands.[CustomCommand](/api/oM/Framework/Adapter/ExecuteCommands/CustomCommand)
     - BH.oM.Adapter.Commands.[Exit](/api/oM/Framework/Adapter/ExecuteCommands/Exit)
-    - BH.oM.Adapter.Commands.[ImportFile](/api/oM/Framework/Adapter/ExecuteCommands/Import)
+    - BH.oM.Adapter.Commands.[ImportFile](/api/oM/Framework/Adapter/ExecuteCommands/ImportFile)
     - BH.oM.Adapter.Commands.[NewModel](/api/oM/Framework/Adapter/ExecuteCommands/NewModel)
     - BH.oM.Adapter.Commands.[Open](/api/oM/Framework/Adapter/ExecuteCommands/Open)
     - BH.oM.Adapter.Commands.[Save](/api/oM/Framework/Adapter/ExecuteCommands/Save)
@@ -1650,7 +1650,7 @@ title: IObject
     - BH.oM.UI.[ParamAdded](/api/oM/UI/UI/Updates/ParamAdded)
     - BH.oM.UI.[ParamMoved](/api/oM/UI/UI/Updates/ParamMoved)
     - BH.oM.UI.[ParamRemoved](/api/oM/UI/UI/Updates/ParamRemoved)
-    - BH.oM.UI.[ParamUpdated](/api/oM/UI/UI/Updates/ParamReplaced)
+    - BH.oM.UI.[ParamUpdated](/api/oM/UI/UI/Updates/ParamUpdated)
     - BH.oM.Verification.Specifications.[Specification](/api/oM/Framework/Verification/Specifications/Specification)
     - BH.oM.Verification.Results.[FormulaConditionResult](/api/oM/Framework/Verification/Results/Conditions/FormulaConditionResult)
     - BH.oM.Verification.Results.[IsNotNullResult](/api/oM/Framework/Verification/Results/Conditions/IsNotNullResult)
@@ -1737,12 +1737,12 @@ The following properties are defined as extension methods in one of the BHoM_Eng
 
 | Name             | Type             | Description      | Quantity         | Engine           |
 |------------------|------------------|------------------|------------------|------------------|
-| DeepClone | T | - | - | BHoM_Engine |
-| EnumValues | [IEnumerable](https://learn.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1?view=netstandard-2.0)&lt;T&gt; | - | - | Reflection_Engine |
+| DeepClone | T | Creates a deep clone of an object, i.e. a copy where all nested objects are copied as well. | - | BHoM_Engine |
+| EnumValues | [IEnumerable](https://learn.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1?view=netstandard-2.0)&lt;T&gt; | Gets all the values of the enum that the given enum value belongs to. | - | Reflection_Engine |
 | Hash | [string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0) | Computes a Hash code for the iObject. The hash uniquely represents an object's state, based on its properties and their values. It can be used for comparisons.<br>You can change how the hash is computed by changing the settings in the ComparisonConfig. | - | BHoM_Engine |
 | IGeometry3D | [IGeometry](/api/oM/Dimensional/Geometry/Interface/IGeometry) | Queries a three-dimensional geometry out of an IObject, if available. This geometry may be used for downstream tasks such as graphical representation, volume determination, or others. | - | BHoM_Engine |
 | RenderMesh | [RenderMesh](/api/oM/Graphics/Graphics/Render/RenderMesh) | Returns a RenderMesh of the object, that is a mesh usable for graphical display. | - | Graphics_Engine |
-| ShallowClone | T | - | - | BHoM_Engine |
+| ShallowClone | T | Creates a shallow clone of an object, i.e. a copy that still references the same nested objects as the original. | - | BHoM_Engine |
 
 
 ## Code and Schema

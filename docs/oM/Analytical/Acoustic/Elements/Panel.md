@@ -50,7 +50,7 @@ The following properties are defined as extension methods in one of the BHoM_Eng
 
 | Name             | Type             | Description      | Quantity         | Engine           |
 |------------------|------------------|------------------|------------------|------------------|
-| Plane | [Plane](/api/oM/Dimensional/Geometry/Vector/Plane) | - | - | Acoustic_Engine |
+| Plane | [Plane](/api/oM/Dimensional/Geometry/Vector/Plane) | Gets the plane of an acoustic panel, defined by the first three vertices of its surface mesh. | - | Acoustic_Engine |
 
 
 ## Code and Schema
