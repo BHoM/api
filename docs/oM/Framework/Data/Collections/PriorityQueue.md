@@ -46,7 +46,7 @@ The following properties are defined as extension methods in one of the BHoM_Eng
 | Name             | Type             | Description      | Quantity         | Engine           |
 |------------------|------------------|------------------|------------------|------------------|
 | Count | [int](https://learn.microsoft.com/en-us/dotnet/api/System.Int32?view=netstandard-2.0) | Get the number of items in the Priority Queue Data. | - | Data_Engine |
-| Peek | T | - | - | Data_Engine |
+| Peek | T | Gets the item at the front of a PriorityQueue without removing it. The queue must not be empty. | - | Data_Engine |
 
 
 ## Code and Schema

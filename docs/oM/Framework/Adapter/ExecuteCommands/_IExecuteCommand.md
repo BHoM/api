@@ -33,7 +33,7 @@ Classes implementing IExecuteCommand are commands compatible with the `Execute` 
     - BH.oM.Adapter.Commands.[Close](/api/oM/Framework/Adapter/ExecuteCommands/Close)
     - BH.oM.Adapter.Commands.[CustomCommand](/api/oM/Framework/Adapter/ExecuteCommands/CustomCommand)
     - BH.oM.Adapter.Commands.[Exit](/api/oM/Framework/Adapter/ExecuteCommands/Exit)
-    - BH.oM.Adapter.Commands.[ImportFile](/api/oM/Framework/Adapter/ExecuteCommands/Import)
+    - BH.oM.Adapter.Commands.[ImportFile](/api/oM/Framework/Adapter/ExecuteCommands/ImportFile)
     - BH.oM.Adapter.Commands.[NewModel](/api/oM/Framework/Adapter/ExecuteCommands/NewModel)
     - BH.oM.Adapter.Commands.[Open](/api/oM/Framework/Adapter/ExecuteCommands/Open)
     - BH.oM.Adapter.Commands.[Save](/api/oM/Framework/Adapter/ExecuteCommands/Save)

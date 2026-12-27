@@ -48,10 +48,10 @@ The following properties are defined as extension methods in one of the BHoM_Eng
 
 | Name             | Type             | Description      | Quantity         | Engine           |
 |------------------|------------------|------------------|------------------|------------------|
-| Depth | [double](https://learn.microsoft.com/en-us/dotnet/api/System.Double?view=netstandard-2.0) | Returns total depth of a frame edge property | - | Facade_Engine |
-| SimpleGeometry | [Polyline](/api/oM/Dimensional/Geometry/Curve/Polyline) | Returns a simple rectangular geometric representation a frame edge property | - | Facade_Engine |
-| Width | [double](https://learn.microsoft.com/en-us/dotnet/api/System.Double?view=netstandard-2.0) | Returns total width of a frame edge property | - | Facade_Engine |
-| WidthIntoOpening | [double](https://learn.microsoft.com/en-us/dotnet/api/System.Double?view=netstandard-2.0) | Returns total width of a frame edge property | - | Facade_Engine |
+| Depth | [double](https://learn.microsoft.com/en-us/dotnet/api/System.Double?view=netstandard-2.0) | Returns total depth of a frame edge property. | - | Facade_Engine |
+| SimpleGeometry | [Polyline](/api/oM/Dimensional/Geometry/Curve/Polyline) | Returns a simple rectangular geometric representation a frame edge property. | - | Facade_Engine |
+| Width | [double](https://learn.microsoft.com/en-us/dotnet/api/System.Double?view=netstandard-2.0) | Returns total width of a frame edge property. | - | Facade_Engine |
+| WidthIntoOpening | [double](https://learn.microsoft.com/en-us/dotnet/api/System.Double?view=netstandard-2.0) | Returns total width of a frame edge property. | - | Facade_Engine |
 
 
 ## Code and Schema

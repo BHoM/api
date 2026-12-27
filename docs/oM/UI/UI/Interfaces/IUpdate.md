@@ -33,7 +33,7 @@ title: IUpdate
     - BH.oM.UI.[ParamAdded](/api/oM/UI/UI/Updates/ParamAdded)
     - BH.oM.UI.[ParamMoved](/api/oM/UI/UI/Updates/ParamMoved)
     - BH.oM.UI.[ParamRemoved](/api/oM/UI/UI/Updates/ParamRemoved)
-    - BH.oM.UI.[ParamUpdated](/api/oM/UI/UI/Updates/ParamReplaced)
+    - BH.oM.UI.[ParamUpdated](/api/oM/UI/UI/Updates/ParamUpdated)
 
 
 ## Properties

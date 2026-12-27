@@ -742,7 +742,7 @@ title: BHoMObject
     - BH.oM.UI.[ParamAdded](/api/oM/UI/UI/Updates/ParamAdded)
     - BH.oM.UI.[ParamMoved](/api/oM/UI/UI/Updates/ParamMoved)
     - BH.oM.UI.[ParamRemoved](/api/oM/UI/UI/Updates/ParamRemoved)
-    - BH.oM.UI.[ParamUpdated](/api/oM/UI/UI/Updates/ParamReplaced)
+    - BH.oM.UI.[ParamUpdated](/api/oM/UI/UI/Updates/ParamUpdated)
     - BH.oM.Verification.Specifications.[Specification](/api/oM/Framework/Verification/Specifications/Specification)
     - BH.oM.Verification.Requirements.[Requirement](/api/oM/Framework/Verification/Requirements/Requirement)
     - BH.oM.Versioning.[VersioningEvent](/api/oM/Framework/Versioning/VersioningEvent)
@@ -780,9 +780,9 @@ The following properties are defined as extension methods in one of the BHoM_Eng
 |------------------|------------------|------------------|------------------|------------------|
 | AdapterIds | [object](https://learn.microsoft.com/en-us/dotnet/api/System.Object?view=netstandard-2.0) | Returns the BHoMObject's Id of the provided FragmentType. If more than one matching IdFragment is found, the method returns a List of all Ids of that type.If none is found, `null` is returned. | - | Adapter_Engine |
 | CategoryName | [string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0) | Gets Revit category name from BHoMObject. | - | Revit_Engine |
-| DeepClone | T | - | - | BHoM_Engine |
+| DeepClone | T | Creates a deep clone of an object, i.e. a copy where all nested objects are copied as well. | - | BHoM_Engine |
 | ElementId | [long](https://learn.microsoft.com/en-us/dotnet/api/System.Int64?view=netstandard-2.0) | Returns integer representation of ElementId of Revit element correspondent to given BHoMObject. This value is stored in RevitIdentifiers fragment. | - | Revit_Engine |
-| EnumValues | [IEnumerable](https://learn.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1?view=netstandard-2.0)&lt;T&gt; | - | - | Reflection_Engine |
+| EnumValues | [IEnumerable](https://learn.microsoft.com/en-us/dotnet/api/System.Collections.Generic.IEnumerable-1?view=netstandard-2.0)&lt;T&gt; | Gets all the values of the enum that the given enum value belongs to. | - | Reflection_Engine |
 | ExplicitBulk | [ExplicitBulk](/api/oM/Physical/Physical/Elements/ExplicitBulk) | Queries the material take off information stored as a fragment on the object and return it as an ExplicitBulk element. This could be data extracted from an external package such as Revit and stored in VolumetricMaterialTakeoff fragment attached to a given BHoMObject when pulled. | - | Matter_Engine |
 | FamilyName | [string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0) | Gets the name of Revit family correspondent to given BHoMObject. This value is stored in  RevitIdentifiers fragment. | - | Revit_Engine |
 | FamilyTypeName | [string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0) | Gets the name of Revit family type correspondent to given BHoMObject. This value is stored in RevitIdentifiers fragment. | - | Revit_Engine |
@@ -801,13 +801,13 @@ The following properties are defined as extension methods in one of the BHoM_Eng
 | LinkDocument | [string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0) | Returns name of the link document containing the Revit element correspondent to given BHoM object. This value is stored in RevitIdentifiers fragment. | - | Revit_Engine |
 | RenderMesh | [RenderMesh](/api/oM/Graphics/Graphics/Render/RenderMesh) | Returns a RenderMesh of the object, that is a mesh usable for graphical display. | - | Graphics_Engine |
 | RenderMeshes | [List](https://learn.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1?view=netstandard-2.0)&lt;[RenderMesh](/api/oM/Graphics/Graphics/Render/RenderMesh)&gt; | Returns render meshes of Revit element correspondent to given BHoMObject. This value is stored in RevitRepresentation fragment. | - | Revit_Engine |
-| RevisionFragment | [RevisionFragment](/api/oM/Framework/Diffing/RevisionFragment) | - | - | Diffing_Engine |
+| RevisionFragment | [RevisionFragment](/api/oM/Framework/Diffing/RevisionFragment) | Gets the RevisionFragment stored on an object. Returns null if the object does not have one. | - | Diffing_Engine |
 | RevitEdges | [List](https://learn.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1?view=netstandard-2.0)&lt;[ICurve](/api/oM/Dimensional/Geometry/Curve/ICurve)&gt; | Returns edges of Revit element correspondent to given BHoMObject. This value is stored in RevitGeometry fragment. | - | Revit_Engine |
 | RevitMeshes | [List](https://learn.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1?view=netstandard-2.0)&lt;[Mesh](/api/oM/Dimensional/Geometry/Mesh/Mesh)&gt; | Returns mesh geometry of Revit element correspondent to given BHoMObject. This value is stored in RevitGeometry fragment. | - | Revit_Engine |
 | RevitSurfaces | [List](https://learn.microsoft.com/en-us/dotnet/api/System.Collections.Generic.List-1?view=netstandard-2.0)&lt;[ISurface](/api/oM/Dimensional/Geometry/Surface/ISurface)&gt; | Returns surface geometry of Revit element correspondent to given BHoMObject. This value is stored in RevitGeometry fragment. | - | Revit_Engine |
-| ShallowClone | T | - | - | BHoM_Engine |
-| ShallowClone | T | - | - | BHoM_Engine |
-| TaggedName | [string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0) | - | - | Serialiser_Engine |
+| ShallowClone | T | Creates a shallow clone of an object, i.e. a copy that still references the same nested objects as the original. | - | BHoM_Engine |
+| ShallowClone | T | Creates a shallow clone of a BHoMObject, optionally with a new BHoM_Guid. The CustomData, Tags and Fragments collections are copied, while all other nested objects are shared with the original. | - | BHoM_Engine |
+| TaggedName | [string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0) | Gets the tagged name of an object, i.e. a text combining its name and tags. | - | Serialiser_Engine |
 | UniqueId | [string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0) | Retrieves the Revit UniqueId stored on a BHoMObject, if found, otherwise returns null. The UniqueId is stored in the `PersistentId` property of a `RevitIdentifiers` fragment. | - | Revit_Engine |
 | Workset | [string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0) | Returns name of the workset to which the Revit element correspondent to given BHoMObject belongs. This value is stored in RevitIdentifiers fragment. | - | Revit_Engine |
 

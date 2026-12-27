@@ -69,7 +69,7 @@ The following properties are defined as extension methods in one of the BHoM_Eng
 
 | Name             | Type             | Description      | Quantity         | Engine           |
 |------------------|------------------|------------------|------------------|------------------|
-| TrackingLines | [Dictionary](https://learn.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2?view=netstandard-2.0)&lt;[string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0), [Line](/api/oM/Dimensional/Geometry/Curve/Line)&gt; | - | - | Humans_Engine |
+| TrackingLines | [Dictionary](https://learn.microsoft.com/en-us/dotnet/api/System.Collections.Generic.Dictionary-2?view=netstandard-2.0)&lt;[string](https://learn.microsoft.com/en-us/dotnet/api/System.String?view=netstandard-2.0), [Line](/api/oM/Dimensional/Geometry/Curve/Line)&gt; | Gets the tracking lines of a skeleton, with the name of the corresponding body part as key. | - | Humans_Engine |
 
 
 ## Code and Schema

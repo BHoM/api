@@ -66,7 +66,7 @@ Assembly: UI_oM.dll
 
 The C# class definition is available on github:
 
-- [ParamUpdated.cs](https://github.com/BHoM/BHoM_UI/blob/develop/UI_oM/Updates\ParamReplaced.cs)
+- [ParamUpdated.cs](https://github.com/BHoM/BHoM_UI/blob/develop/UI_oM/Updates\ParamUpdated.cs)
 
 All history and changes of the class can be found by inspection the history.
 ### JSON Schema implementation

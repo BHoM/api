@@ -41,7 +41,7 @@ Assembly: Adapter_oM.dll
 
 The C# class definition is available on github:
 
-- [ImportFile.cs](https://github.com/BHoM/BHoM_Adapter/blob/develop/Adapter_oM/ExecuteCommands\Import.cs)
+- [ImportFile.cs](https://github.com/BHoM/BHoM_Adapter/blob/develop/Adapter_oM/ExecuteCommands\ImportFile.cs)
 
 All history and changes of the class can be found by inspection the history.
 ### JSON Schema implementation
